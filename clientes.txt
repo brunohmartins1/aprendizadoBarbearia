@@ -1,0 +1,3 @@
+2;Bruno Martins;brnhenriquemr@gmail.com;123456;2026-02-26
+2;Marcos Henrique;marcos@gmail.com;123456;2026-02-26
+0;ADMINISTRADOR;admin;1234567;2026-02-26

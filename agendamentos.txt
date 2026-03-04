@@ -1,0 +1,5 @@
+marcos@gmail.com;CABELO;2026-03-10T18:30;40.0
+marcos@gmail.com;BARBOTERAPIA;2026-03-03T13:00;45.0
+marcos@gmail.com;CABELO;2026-02-27T14:00;40.0
+marcos@gmail.com;CABELO_BARBA;2026-02-28T15:00;70.0
+marcos@gmail.com;CABELO_BARBOTERAPIA;2026-08-29T13:00;80.0
